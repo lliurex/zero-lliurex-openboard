@@ -1,4 +1,4 @@
-zero-lliurex-openboard (0.20+0lliurex) noble; urgency=medium
+zero-lliurex-openboard (0.20+0lliurex25) noble; urgency=medium
 
   * Revert install from ubuntu repositories
 
