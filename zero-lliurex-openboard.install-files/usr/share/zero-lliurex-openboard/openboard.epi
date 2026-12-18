@@ -3,7 +3,6 @@
 	"pkg_list": [{"name":"openboard","key_store":"zero-lliurex-openboard","custom_icon":"openboard.svg","custom_name":"Openboard: interactive whiteboard"}], 
 	"script": {"name":"/usr/share/zero-lliurex-openboard/openboard_script", "remove":true},
 	"custom_icon_path":"/usr/share/icons/lliurex/apps/48/",
-    "repository": [{"url":"deb http://archive.ubuntu.com/ubuntu/ noble main multiverse restricted universe"},{"url":"deb http://archive.ubuntu.com/ubuntu/ noble-updates main multiverse restricted universe"}],
 	"zomando":"zero-lliurex-openboard"
 	
 	}
