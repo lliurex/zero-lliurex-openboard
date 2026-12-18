@@ -1,6 +1,6 @@
-zero-lliurex-openboard (0.20) noble; urgency=medium
+zero-lliurex-openboard (0.20+0lliurex) noble; urgency=medium
 
-  * Install from ubuntu repositories
+  * Revert install from ubuntu repositories
 
  -- Juanma1980 <juanma1980@gmail.com>  Fri, 18 Dec 2026 09:00:13 +0100
 
